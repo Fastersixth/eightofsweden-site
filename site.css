@@ -132,10 +132,14 @@ html{scroll-padding-top:84px}
 #menu:popover-open .ic i:nth-child(3){transform:rotate(-45deg)}
 @starting-style{#menu:popover-open .ic i:nth-child(1){transform:translateY(-8px)}#menu:popover-open .ic i:nth-child(2){transform:none;opacity:1}#menu:popover-open .ic i:nth-child(3){transform:translateY(8px)}}
 /* menu panel */
-#menu{position:fixed;inset:0 0 auto;width:100%;max-width:none;max-height:100dvh;margin:0;border:0;overflow-y:auto;overscroll-behavior:contain;background:#fff;color:var(--ink);--g:max(5vw,16px,calc(50vw - 620px));padding:10px var(--g) 28px;clip-path:circle(0 at calc(100% - var(--g) - 24px) 34px);transition:clip-path .55s cubic-bezier(.45,.1,.25,1),overlay .55s allow-discrete,display .55s allow-discrete}
-#menu:popover-open{clip-path:circle(hypot(100vw,100dvh) at calc(100% - var(--g) - 24px) 34px)}
-@starting-style{#menu:popover-open{clip-path:circle(0 at calc(100% - var(--g) - 24px) 34px)}}
-#menu::backdrop{background:#0935337a;opacity:0;transition:opacity .38s,overlay .55s allow-discrete,display .55s allow-discrete}
+#menu{position:fixed;inset:0 0 auto;width:100%;max-width:none;max-height:100dvh;margin:0;border:0;overflow-y:auto;overscroll-behavior:contain;background:#fff;color:var(--ink);--g:max(5vw,16px,calc(50vw - 620px));padding:10px var(--g) 28px;z-index:50;clip-path:circle(23px at calc(100% - var(--g) - 24px) 34px);transition:clip-path .75s cubic-bezier(.42,.08,.24,1),overlay .75s allow-discrete,display .75s allow-discrete}
+#menu:popover-open{clip-path:circle(hypot(100vw,100dvh) at calc(100% - var(--g) - 24px) 34px);transition-duration:.55s;transition-timing-function:cubic-bezier(.45,.1,.25,1)}
+/* closing: the content slips up and fades while the panel shrinks back into the icon */
+.mg,.mx{opacity:0;transform:translateY(-22px);transition:opacity .5s ease-in,transform .6s cubic-bezier(.5,0,.6,1)}
+#menu:popover-open :is(.mg,.mx){opacity:1;transform:none;transition:opacity .4s .06s,transform .6s cubic-bezier(.2,.8,.2,1)}
+@starting-style{#menu:popover-open :is(.mg,.mx){opacity:0;transform:translateY(-22px)}}
+@starting-style{#menu:popover-open{clip-path:circle(23px at calc(100% - var(--g) - 24px) 34px)}}
+#menu::backdrop{background:#0935337a;opacity:0;transition:opacity .55s,overlay .75s allow-discrete,display .75s allow-discrete}
 #menu:popover-open::backdrop{opacity:1}
 @starting-style{#menu:popover-open::backdrop{opacity:0}}
 .mt{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
