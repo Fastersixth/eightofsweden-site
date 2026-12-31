@@ -1,521 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0K95N32B68"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-0K95N32B68');
-</script>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EightofSweden | Gaming, Retro and Cyberpunk Phone Cases and Products</title>
-
-    <meta
-      name="description"
-      content="Explore Eight of Sweden – unique cyberpunk, retro, and gaming-inspired phone cases, journals, and accessories. Designed in Sweden for creative minds."
-    />
-    <meta
-      name="keywords"
-      content="Eight of Sweden, cyberpunk phone case, retro italian stripes, gaming mouse pad, cyberpunk notebook, vaporwave, pixel art, cyberpunk 2077 inspired, cool iphone case, retro gamer gift, designer phone cover"
-    />
-    <meta property="og:image" content="https://eightofsweden.se/logo.png" />
-    <link rel="icon" type="image/png" href="logo.png" />
-
-    <style>
-      body {
-        margin: 0;
-        font-family: "Inter", Arial, sans-serif;
-        background-color: #f9f9f9;
-        color: #222;
-      }
-
-      header {
-        background-color: #434342;
-        
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 10px 20px;
-        position: relative;
-      }
-
-      .left-section {
-        display: flex;
-        align-items: center;
-        position: absolute;
-        left: 20px;
-      }
-
-      .menu-toggle {
-        background: none;
-        border: none;
-        color: white;
-        font-size: 1.8rem;
-        cursor: pointer;
-        margin-right: 10px;
-      }
-
-      header img {
-        height: 80px;
-        width: auto;
-        object-fit: cover;
-        transform: scale(1.4);
-      }
-
-      .search-bar {
-        flex: 1;
-        max-width: 400px;
-        text-align: center;
-      }
-
-      .search-bar input {
-  width: 100%;
-  padding: 8px 14px;
-  border-radius: 20px;
-  border: none;
-  background: #1e1e1e;
-  color: #fff;
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eight of Sweden</title>
+<meta name="description" content="Retro and gaming phone cases, mugs, desk mats and gifts from Eight of Sweden in Stockholm. Made to order and sold on Etsy.">
+<link rel="canonical" href="https://eightofsweden.se/">
+<meta property="og:title" content="Eight of Sweden: retro and gaming gifts">
+<meta property="og:description" content="Phone cases, mugs, desk mats and gifts from Stockholm. Made to order, sold on Etsy.">
+<meta property="og:image" content="https://eightofsweden.se/img/share.jpg">
+<meta property="og:url" content="https://eightofsweden.se/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e4a48">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e4a48'/%3E%3Cg fill='none' stroke-width='3.4'%3E%3Ccircle cx='16' cy='10.5' r='4.6' stroke='%23f3b33d'/%3E%3Ccircle cx='16' cy='21' r='5.8' stroke='%23e8622c'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Shrikhand;src:url(fonts/shrikhand.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--green:#0e4a48;--deep:#093533;--ink:#10302f;--sun:#f3b33d;--red:#c8402a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+p{margin:0}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px,calc(50vw - 620px))}
+.btn{display:inline-block;background:var(--sun);color:var(--deep);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:999px}
+.btn:hover{background:#ffc75e}
+.hero{background:var(--green);color:#fff;position:relative;overflow:hidden;padding-block:0}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding-block:18px;position:relative;z-index:2}
+nav a{text-decoration:none;font-weight:600;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav a:first-child{font:400 25px/1 Shrikhand,Georgia,serif;margin-right:auto}
+.say{max-width:680px;padding-block:clamp(22px,4vw,52px) 28px;position:relative;z-index:2}
+h1{font-size:clamp(36px,5.4vw,60px)}
+.say p{font-size:19px;max-width:34em;margin:16px 0 24px}
+.hero svg{position:absolute;left:0;bottom:0;width:100%;height:46%}
+.row{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3.4vw,52px);position:relative;z-index:1;margin-bottom:-36px}
+.row a{flex:0 1 215px;transition:transform .25s}
+.row a:nth-child(odd){margin-bottom:34px}
+.row a:hover{transform:translateY(-10px)}
+.row img{width:100%;filter:drop-shadow(10px 14px 10px #0005)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 32px;margin-bottom:28px}
+.f{display:none;flex-wrap:wrap;gap:8px}
+.js .f{display:flex}
+button{font:600 16px Figtree,system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--green);border-radius:999px;min-height:44px;padding:0 17px;cursor:pointer}
+button[aria-pressed=true]{background:var(--green);color:#fff}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,46%),1fr));gap:34px clamp(12px,2vw,26px)}
+li[hidden]{display:none}
+li a{display:block;text-decoration:none}
+li img{width:100%;border:1px solid #dfe6e3;border-radius:14px}
+li a:hover img{border-color:var(--green)}
+h3{font-size:18px;line-height:1.25;margin:13px 0 4px}
+li p{font-size:16px;line-height:1.4}
+li span{display:inline-block;margin-top:7px;font-weight:700;color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.name{background:var(--sun);display:grid;grid-template-columns:1.1fr 1fr;gap:20px 6vw;align-items:center;padding-block:0;overflow:hidden}
+.name div{padding-block:clamp(40px,6vw,84px)}
+.name p{margin:16px 0 24px;max-width:32em}
+.name .btn{background:var(--green);color:#fff}
+.name .btn:hover{background:var(--deep)}
+.name img{width:min(250px,76%);margin:56px auto;transform:rotate(7deg);filter:drop-shadow(12px 14px 10px #0004)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px 6vw}
+.two p{margin-top:14px;max-width:36em}
+footer{background:var(--deep);color:#fff}
+footer h2{font-size:26px}
+footer .two{font-size:16px}
+footer .btn{margin-top:22px}
+.end{border-top:1px solid #ffffff40;margin-top:40px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15px}
+@media(max-width:700px){
+.row{margin-bottom:-14px}.row a:nth-child(4){display:none}
+.name,.two{grid-template-columns:minmax(0,1fr)}.name div{padding-bottom:0}.name img{width:200px;margin:10px auto 48px}
+nav{gap:0 20px}nav a:first-child{width:100%}
 }
-
-      .icons {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-        position: absolute;
-        right: 20px;
-      }
-
-      .icons a {
-        color: white;
-        text-decoration: none;
-        font-size: 1.3rem;
-      }
-
-      nav {
-        display: none;
-        flex-direction: column;
-        background: #f2f2f2;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        align-items: center;
-        padding: 10px 0;
-      }
-
-      nav.active {
-        display: flex;
-      }
-
-      nav a {
-        color: #333;
-        text-decoration: none;
-        padding: 8px;
-        font-weight: 600;
-        transition: 0.3s;
-      }
-
-      nav a:hover {
-        color: #0077cc;
-      }
-
-      .category-bar {
-        background: #fafafa;
-        border-top: 1px solid #ddd;
-        border-bottom: 1px solid #ddd;
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 20px;
-        padding: 10px 20px;
-      }
-
-      .category-bar a {
-        color: #555;
-        text-decoration: none;
-        font-size: 0.9rem;
-        transition: 0.3s;
-      }
-
-      .category-bar a:hover {
-        color: #0077cc;
-      }
-
-      /* --- HERO BANNER --- */
-      .hero-banner {
-        position: relative;
-        width: 100%;
-        height: 420px;
-        background: url("https://i.etsystatic.com/43458184/r/isbl/55adfd/80602858/isbl_3360x840.80602858_cdwu3xzf.jpg") center/cover no-repeat;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .hero-banner::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.25);
-      }
-
-      .hero-banner h1 {
-        position: relative;
-        color: white;
-        font-size: 2.5rem;
-        z-index: 1;
-        text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
-      }
-
-      .hero {
-        text-align: center;
-        padding: 60px 20px 60px;
-        background: linear-gradient(to bottom, #ffffff, #f1f3f4);
-      }
-
-      .hero h1 {
-        font-size: 2.4rem;
-        margin-bottom: 12px;
-        color: #111;
-      }
-
-      .hero p {
-        color: #555;
-        max-width: 600px;
-        margin: 0 auto 32px;
-      }
-
-      .hero a {
-        background-color: #0077cc;
-        color: white;
-        padding: 12px 32px;
-        border-radius: 30px;
-        text-decoration: none;
-        font-weight: bold;
-        transition: background 0.2s;
-      }
-
-      .hero a:hover {
-        background-color: #005fa3;
-      }
-
-      .products {
-        max-width: 1300px;
-        margin: 0 auto;
-        padding: 40px 20px 80px;
-      }
-
-      .products h2 {
-        text-align: center;
-        font-size: 2rem;
-        margin-bottom: 40px;
-        color: #111;
-      }
-
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 25px;
-      }
-
-      .card {
-        background-color: #fff;
-        border-radius: 12px;
-        overflow: hidden;
-        text-align: center;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        height: 100%;
-        transition: transform 0.2s, box-shadow 0.2s;
-      }
-
-      .card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
-      }
-
-      .card img {
-        width: 100%;
-        height: 320px;
-        object-fit: cover;
-      }
-
-      .card h3 {
-        margin: 16px 0 8px;
-        color: #222;
-        font-size: 1.1rem;
-      }
-
-      .desc {
-        color: #555;
-        font-size: 0.9rem;
-        padding: 0 15px 10px;
-        flex-grow: 1;
-      }
-
-      .card a {
-        display: inline-block;
-        background-color: #0077cc;
-        color: white;
-        padding: 10px 24px;
-        border-radius: 30px;
-        font-weight: bold;
-        text-decoration: none;
-        text-transform: uppercase;
-        margin: 15px auto 20px;
-        transition: all 0.3s ease;
-      }
-
-      .card a:hover {
-        background-color: #005fa3;
-      }
-
-      footer {
-        background: #f1f1f1;
-        text-align: center;
-        padding: 30px 20px;
-        color: #555;
-        font-size: 0.9rem;
-        border-top: 1px solid #ddd;
-      }
-
-      #cookie-banner {
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        background: #f1f1f1;
-        color: #333;
-        text-align: center;
-        padding: 15px 10px;
-        font-size: 0.85rem;
-        border-top: 1px solid #ccc;
-        z-index: 999;
-        display: none;
-      }
-
-      #cookie-banner button {
-        margin-left: 10px;
-        padding: 6px 18px;
-        background: #0077cc;
-        border: none;
-        color: white;
-        font-weight: bold;
-        border-radius: 20px;
-        cursor: pointer;
-      }
-
-      @media (max-width: 1024px) {
-        .grid { grid-template-columns: repeat(3, 1fr); }
-      }
-
-      @media (max-width: 768px) {
-        .grid { grid-template-columns: repeat(2, 1fr); }
-        .hero-banner { height: 260px; }
-        .hero-banner h1 { font-size: 1.8rem; text-align: center; }
-      }
-
-      @media (max-width: 480px) {
-        .grid { grid-template-columns: 1fr; }
-      }
-    </style>
-  </head>
-
- <body>
-    <header>
-      <div class="left-section">
-        <button class="menu-toggle">☰</button>
-        <img src="logo.png" alt="Eight of Sweden logo" />
-      </div>
-      <div class="search-bar">
-        <input type="text" id="searchInput" placeholder="Search..." />
-      </div>
-      <div class="icons">
-        <a href="#">♡</a>
-        <a href="#">🛒</a>
-      </div>
-      <nav>
-        <a href="#products">Products</a>
-        <a href="#about">About</a>
-        <a href="https://eightofsweden.etsy.com" target="_blank">Etsy Shop</a>
-      </nav>
-    </header>
-
-    <!-- Ny banner högst upp -->
-    <section class="hero-banner">
-      <!-- <h1>Eight of Sweden – Creative Gear for Gamers</h1> -->
-    </section>
-
-    <div class="category-bar">
-      <a href="#">All</a>
-      <a href="#">On Sale</a>
-      <a href="#">Phone Cases</a>
-      <a href="#">Retro</a>
-      <a href="#">Cyberpunk</a>
-      <a href="#">Notebooks</a>
-      <a href="#">Mugs</a>
-      <a href="#">Mousepads</a>
-      <a href="#">Hats</a>
-      <a href="#">Digital</a>
-      <a href="#">Puzzles</a>
-      <a href="#">Beer Accessories</a>
-    </div>
-
-    <section class="hero">
-      <h1>Gaming • Retro • Cyberpunk • Gear</h1>
-      <p>
-        Designed in Sweden — inspired by neon lights, pixel art and retro gaming culture.
-        Discover handcrafted phone cases, journals and accessories for creators and dreamers.
-      </p>
-      <a href="https://eightofsweden.etsy.com" target="_blank">Visit Etsy Shop</a>
-    </section>
-
-    <section class="products" id="products">
-      <h2>Featured Products</h2>
-      <div class="grid" id="productGrid">
-        <!-- --- START PRODUKTER --- -->
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/5953c8/7356404692/il_794xN.7356404692_hnws.jpg" alt="Retro Italian Stripes Phone Case" />
-          <h3>Custom Year Retro Phone Case</h3>
-          <p class="desc">Retro design with your Year customized on the phone case</p>
-          <a href="https://eightofsweden.etsy.com/listing/4398549233" target="_blank">View on Etsy</a>
-        </div>
-        
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/229be2/7336492405/il_1588xN.7336492405_pr18.jpg" alt="Retro Italian Stripes Phone Case" />
-          <h3>Retro Italian Stripes Phone Case</h3>
-          <p class="desc">Minimalist retro design with Italian racing stripes.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4350128325" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/51aed8/7288693462/il_1588xN.7288693462_2kht.jpg" alt="Retro Italian Stripes Phone Case (Alt)" />
-          <h3>Retro Italian Stripes Phone Case (Alt)</h3>
-          <p class="desc">Minimalist italian retro design, vintage look and slim feel.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4350136065" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/9e60ab/6582623416/il_1588xN.6582623416_iujn.jpg" alt="Cyberpunk 2077 Tough Phone Case" />
-          <h3>Cyberpunk 2077 Tough Phone Case</h3>
-          <p class="desc">Cyberpunk style protective case with matte or glossy finish.</p>
-          <a href="https://eightofsweden.etsy.com/listing/1861688103" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/50c203/7336147659/il_1588xN.7336147659_5wx6.jpg" alt="Retro Karate Fighting Game Phone Case" />
-          <h3>Retro Karate Fighting Game Phone Case</h3>
-          <p class="desc">Old-school fighting game vibe. Perfect for nostalgic gamers.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4382604556" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/5c4884/7179519483/il_1588xN.7179519483_1fh8.jpg" alt="Cyber Punk Red and Black Phone Case" />
-          <h3>Cyber Punk Red and Black Tough Phone Case</h3>
-          <p class="desc">Bold red and black cyberpunk style with extra durability.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4356565554" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/a477cc/7163587242/il_1588xN.7163587242_k4li.jpg" alt="Cyberpunk City Spiral Notebook" />
-          <h3>Cyberpunk City Spiral Notebook</h3>
-          <p class="desc">Retro futuristic spiral notebook for ideas, art and chaos.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4362411992" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/39e8b3/7342705104/il_1588xN.7342705104_m80x.jpg" alt="Neon Cyberpunk Journal" />
-          <h3>Neon Cyberpunk Journal – Press Play</h3>
-          <p class="desc">Neon glow, dark city mood. The perfect gamer’s journal.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4396202828" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/1b6a64/7329107602/il_1588xN.7329107602_ay3d.jpg" alt="Gaming Mouse Pad Cyberpunk" />
-          <h3>Gaming Mouse Pad – Punk / Cyberpunk</h3>
-          <p class="desc">Massive gaming mouse pad with cyberpunk look and feel.</p>
-          <a href="https://eightofsweden.etsy.com/listing/4394021619">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/f676a6/6241750062/il_794xN.6241750062_snu6.jpg" alt="Gaming Mouse Pad Cyberpunk" />
-          <h3>Gaming Mouse Pad</h3>
-          <p class="desc">Gaming mouse pad with cool print</p>
-          <a href="https://eightofsweden.etsy.com/listing/1787722549" target="_blank">View on Etsy</a>
-        </div>
-
-        <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/f7c613/7273509342/il_794xN.7273509342_osjp.jpg" alt="Gaming Mouse Pad Cyberpunk" />
-          <h3>K.O. Men's Heavy Oversized Tee</h3>
-          <p class="desc">Cool Gaming K.O. (knock out) T-Shirt</p>
-          <a href="https://eightofsweden.etsy.com/listing/4384609124" target="_blank">View on Etsy</a>
-        </div>
-
-      <div class="card">
-          <img src="https://i.etsystatic.com/43458184/r/il/c10fe8/6857558083/il_794xN.6857558083_a35d.jpg" alt="Gaming Mouse Pad Cyberpunk" />
-          <h3>Red Cyberpunk Leggings: Neon Geometric Futuristic Yoga Pants</h3>
-          <p class="desc">Cool Gaming K.O. (knock out) T-Shirt</p>
-          <a href="https://eightofsweden.etsy.com/listing/1906665943" target="_blank">View on Etsy</a>
-        </div>
-      </div>
-
-      <div id="no-results">
-        <p>No results found.</p>
-        <a href="https://eightofsweden.etsy.com" target="_blank">Visit Etsy Shop</a>
-      </div>
-    </section>
-
-    <footer id="about">
-      <p>© 2025 Eight of Sweden. All rights reserved.<br />Unique cyberpunk, retro and gaming designs.</p>
-    </footer>
-
-    <div id="cookie-banner">
-      We use cookies to improve your browsing experience. You can accept or leave this site.
-      <button id="cookie-accept">Accept</button>
-    </div>
-
-    <script>
-      // menu
-      document.querySelector(".menu-toggle").addEventListener("click", () => {
-        document.querySelector("nav").classList.toggle("active");
-      });
-
-      // cookies
-      document.addEventListener("DOMContentLoaded", () => {
-        const banner = document.getElementById("cookie-banner");
-        if (!localStorage.getItem("cookiesAccepted")) banner.style.display = "block";
-        document.getElementById("cookie-accept").addEventListener("click", () => {
-          localStorage.setItem("cookiesAccepted", "true");
-          banner.style.display = "none";
-        });
-      });
-
-      // search
-      const searchInput = document.getElementById("searchInput");
-      const cards = document.querySelectorAll(".card");
-      const noResults = document.getElementById("no-results");
-
-      searchInput.addEventListener("input", function () {
-        const term = this.value.toLowerCase();
-        let visible = 0;
-
-        cards.forEach(card => {
-          const text = card.innerText.toLowerCase();
-          if (text.includes(term)) {
-            card.style.display = "flex";
-            visible++;
-          } else {
-            card.style.display = "none";
-          }
-        });
-
-        noResults.style.display = visible === 0 ? "block" : "none";
-      });
-    </script>
-  </body>
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero band">
+<svg viewBox="0 0 1440 460" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke-width="34"><path stroke="#f6e3bd" d="M-20 60C380 60 420 330 800 330S1200 120 1460 120"/><path stroke="#f3b33d" d="M-20 94C380 94 420 364 800 364S1200 154 1460 154"/><path stroke="#e8622c" d="M-20 128C380 128 420 398 800 398S1200 188 1460 188"/><path stroke="#c8402a" d="M-20 162C380 162 420 432 800 432S1200 222 1460 222"/><path stroke="#2f8f86" d="M-20 196C380 196 420 466 800 466S1200 256 1460 256"/></g></svg>
+<nav aria-label="Main"><a href="#top">Eight of Sweden</a><a href="#products">Products</a><a href="#about">About</a><a href="https://eightofsweden.etsy.com">Etsy shop</a></nav>
+<div class="say" id="top"><h1>Retro and gaming gifts from Sweden</h1><p>Phone cases, mugs and desk mats with calculators, controllers and one very tired punk cat. Made to order and sold in our Etsy shop.</p><a class="btn" href="https://eightofsweden.etsy.com">Visit the Etsy shop</a></div>
+<div class="row"><a href="https://eightofsweden.etsy.com/listing/4649034383"><img src="img/hero-side-quest.webp" width="458" height="900" alt="Green phone case with a fantasy map"></a><a href="https://eightofsweden.etsy.com/listing/4648597405"><img src="img/hero-still-playing.webp" width="458" height="900" alt="Cream phone case with rainbow stripes and a game controller"></a><a href="https://eightofsweden.etsy.com/listing/4652592061"><img src="img/hero-calculator.webp" width="458" height="900" alt="Navy phone case that looks like a retro calculator"></a><a href="https://eightofsweden.etsy.com/listing/4649220625"><img src="img/hero-punk-cat.webp" width="458" height="900" alt="Purple phone case with a punk cat"></a></div>
+</header>
+<main>
+<section class="band" id="products">
+<div class="head"><h2>Pick a favourite</h2><div class="f" role="group" aria-label="Filter products"><button data-f="" aria-pressed="true">All</button><button data-f="case" aria-pressed="false">Phone cases</button><button data-f="mug" aria-pressed="false">Mugs</button><button data-f="mat" aria-pressed="false">Desk mats</button><button data-f="home" aria-pressed="false">Home and gifts</button></div></div>
+<ul>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4652592061"><img src="img/4652592061.webp" width="640" height="640" alt="Navy calculator case"><h3>Navy calculator case</h3><p>Pi on the display and 70s stripes across the top.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4652592211"><img src="img/4652592211.webp" width="640" height="640" alt="Cream calculator case"><h3>Cream calculator case</h3><p>The desk calculator your maths teacher had, as a phone case.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4648597405"><img src="img/4648597405.webp" width="640" height="640" alt="Still Playing case"><h3>Still Playing case</h3><p>Rainbow cable, old-school controller, no plans to grow up.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4649220625"><img src="img/4649220625.webp" width="640" height="640" alt="Punk cat case"><h3>Punk cat case</h3><p>Eight lives down. Worth it.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4649034383"><img src="img/4649034383.webp" width="640" height="640" alt="Side quest case" loading="lazy"><h3>Side quest case</h3><p>A fantasy map for people who never finish the main story.</p><span>See it on Etsy</span></a></li>
+<li data-k="mug"><a href="https://eightofsweden.etsy.com/listing/4649212668"><img src="img/4649212668.webp" width="640" height="640" alt="Punk cat mug" loading="lazy"><h3>Punk cat mug</h3><p>The same cat, before its first coffee.</p><span>See it on Etsy</span></a></li>
+<li data-k="mug"><a href="https://eightofsweden.etsy.com/listing/4648592749"><img src="img/4648592749.webp" width="640" height="640" alt="Still Playing mug" loading="lazy"><h3>Still Playing mug</h3><p>70s stripes that run all the way round to the controller.</p><span>See it on Etsy</span></a></li>
+<li data-k="mat"><a href="https://eightofsweden.etsy.com/listing/4649212778"><img src="img/4649212778.webp" width="640" height="640" alt="Punk cat desk mat" loading="lazy"><h3>Punk cat desk mat</h3><p>Pink mohawk, plenty of room for the mouse.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4649220905"><img src="img/4649220905.webp" width="640" height="640" alt="Neon city case" loading="lazy"><h3>Neon city case</h3><p>Rainy street, noodle shop, lights still on.</p><span>See it on Etsy</span></a></li>
+<li data-k="mug"><a href="https://eightofsweden.etsy.com/listing/4649212948"><img src="img/4649212948.webp" width="640" height="640" alt="Neon city mug" loading="lazy"><h3>Neon city mug</h3><p>The city never logs off. Neither do you.</p><span>See it on Etsy</span></a></li>
+<li data-k="mat"><a href="https://eightofsweden.etsy.com/listing/4649221089"><img src="img/4649221089.webp" width="640" height="640" alt="Neon city desk mat" loading="lazy"><h3>Neon city desk mat</h3><p>The whole street, from noodle shop to skyline.</p><span>See it on Etsy</span></a></li>
+<li data-k="home"><a href="https://eightofsweden.etsy.com/listing/4649227103"><img src="img/4649227103.webp" width="640" height="640" alt="Blanket of Not Getting Up" loading="lazy"><h3>Blanket of Not Getting Up</h3><p>A legendary item with a sleeping dragon on it.</p><span>See it on Etsy</span></a></li>
+<li data-k="mug"><a href="https://eightofsweden.etsy.com/listing/4649227183"><img src="img/4649227183.webp" width="640" height="640" alt="Potion of Barely Awake mug" loading="lazy"><h3>Potion of Barely Awake mug</h3><p>Drink before speaking to anyone.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4649212270"><img src="img/4649212270.webp" width="640" height="640" alt="Low Sleep High Score case" loading="lazy"><h3>Low Sleep High Score case</h3><p>Sci-fi panels for the one-more-game crowd.</p><span>See it on Etsy</span></a></li>
+<li data-k="mug"><a href="https://eightofsweden.etsy.com/listing/4649032577"><img src="img/4649032577.webp" width="640" height="640" alt="Side quest mug" loading="lazy"><h3>Side quest mug</h3><p>The side quest was the point.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4651319485"><img src="img/4651319485.webp" width="640" height="640" alt="Slightly Glitched case" loading="lazy"><h3>Slightly Glitched case</h3><p>Works fine. Mostly.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4649698610"><img src="img/4649698610.webp" width="640" height="640" alt="Blue neon armor case" loading="lazy"><h3>Blue neon armor case</h3><p>Glowing blue lines on deep black.</p><span>See it on Etsy</span></a></li>
+<li data-k="case"><a href="https://eightofsweden.etsy.com/listing/4649157241"><img src="img/4649157241.webp" width="640" height="640" alt="Safe room case" loading="lazy"><h3>Safe room case</h3><p>Nothing can hurt you in here. Probably.</p><span>See it on Etsy</span></a></li>
+<li data-k="home"><a href="https://eightofsweden.etsy.com/listing/4649238771"><img src="img/4649238771.webp" width="640" height="640" alt="Cat loaf kitchen towel" loading="lazy"><h3>Cat loaf kitchen towel</h3><p>A bakery where every loaf is a cat.</p><span>See it on Etsy</span></a></li>
+<li data-k="home"><a href="https://eightofsweden.etsy.com/listing/4649230418"><img src="img/4649230418.webp" width="640" height="640" alt="Library date due tote" loading="lazy"><h3>Library date due tote</h3><p>A borrower's card for people with overdue books.</p><span>See it on Etsy</span></a></li>
+</ul>
+</section>
+<section class="band name"><div><h2>Put a name on the sign</h2><p>A blocky little world with a fox, a crystal cave and a big wooden sign. You write the name on the Etsy page, and it is printed on the case or desk mat.</p><a class="btn" href="https://eightofsweden.etsy.com/listing/4649569063">Phone case with a name</a> <a class="btn" style="margin-top:10px" href="https://eightofsweden.etsy.com/listing/4649560740">Desk mat with a name</a></div><img src="img/block-world.webp" width="458" height="900" loading="lazy" alt="Phone case with a colourful block world and the name Oliver on a sign"></section>
+<section class="band two" id="about"><div><h2>A small shop in Stockholm</h2><p>Eight of Sweden is run by Mats, next to a regular job. The shop has been on Etsy since 2023 and has many more designs than the ones shown here.</p></div><div><h2>How ordering works</h2><p>Every product here links to its page on Etsy. There you choose your phone model or size, see the price and shipping to your country, and pay. Your item is then printed to order by a print partner in the EU, the UK or the US.</p></div></section>
+</main>
+<footer class="band"><div class="two"><div><h2>Questions?</h2><p>Send a message through the Etsy shop, about an order or anything else.</p><a class="btn" href="https://eightofsweden.etsy.com">Go to the Etsy shop</a></div><div><h2 id="terms">Terms and privacy</h2><p>This site is a shop window. Nothing is sold here: purchases, payments and returns are handled on Etsy under Etsy's terms and the shop's policies. Eight of Sweden may earn back part of its Etsy fees when you buy through these links. It does not change your price.</p><p>This site sets no cookies and uses no analytics or forms. The web host may keep ordinary technical logs, such as IP addresses. Once you follow a link, the privacy policy of that site applies.</p></div></div>
+<div class="end"><a href="https://www.instagram.com/eightofsweden">Instagram</a><a href="https://www.tiktok.com/@eightofsweden">TikTok</a><a href="#top">Back to top</a><span>The term "Etsy" is a trademark of Etsy, Inc. This site is not made or endorsed by Etsy, Inc.</span></div></footer>
+<script>
+{
+document.documentElement.classList.add('js');
+const b=[...document.querySelectorAll('[data-f]')],items=document.querySelectorAll('[data-k]');
+b.forEach(x=>x.onclick=()=>{
+  b.forEach(y=>y.setAttribute('aria-pressed',y===x));
+  items.forEach(i=>i.hidden=x.dataset.f&&i.dataset.k!==x.dataset.f);
+});
+}
+</script>
+</body>
 </html>
