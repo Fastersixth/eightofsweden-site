@@ -22,6 +22,10 @@ addEventListener('DOMContentLoaded', () => {
     document.startViewTransition(show).finished.finally(() => items.forEach(i => i.style.viewTransitionName = ''));
   });
 
+  // Close the menu when a link in it stays on the same page
+  const menu = document.getElementById('menu');
+  menu?.addEventListener('click', e => { if (e.target.closest('a')) menu.hidePopover(); });
+
   // Picture gallery on product pages
   const gal = document.querySelector('.gal'), thumbs = [...document.querySelectorAll('.th button')];
   if (gal) {
