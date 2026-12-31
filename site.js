@@ -1,0 +1,36 @@
+// Runs in <head>, so that the picture can glide between a product card and its page.
+const calm = matchMedia('(prefers-reduced-motion:reduce)');
+const cardFor = url => document.querySelector(`[data-k] a[href="${new URL(url).pathname}"] img`);
+const name = async (img, done) => { if (img) { img.style.viewTransitionName = 'pic'; await done.catch(() => {}); img.style.viewTransitionName = ''; } };
+addEventListener('pageswap', e => { if (e.viewTransition && e.activation) name(cardFor(e.activation.entry.url), e.viewTransition.finished); });
+addEventListener('pagereveal', e => {
+  const from = self.navigation?.activation?.from;
+  if (e.viewTransition && from?.url) name(cardFor(from.url), e.viewTransition.finished);
+});
+document.documentElement.classList.add('js');
+
+addEventListener('DOMContentLoaded', () => {
+  // Filter on the home page
+  const filters = [...document.querySelectorAll('[data-f]')], items = [...document.querySelectorAll('#products [data-k]')];
+  filters.forEach(b => b.onclick = () => {
+    const show = () => {
+      filters.forEach(x => x.setAttribute('aria-pressed', x === b));
+      items.forEach(i => i.hidden = !!b.dataset.f && i.dataset.k !== b.dataset.f);
+    };
+    if (!document.startViewTransition || calm.matches) return show();
+    items.forEach((i, n) => i.style.viewTransitionName = 'c' + n);
+    document.startViewTransition(show).finished.finally(() => items.forEach(i => i.style.viewTransitionName = ''));
+  });
+
+  // Picture gallery on product pages
+  const gal = document.querySelector('.gal'), thumbs = [...document.querySelectorAll('.th button')];
+  if (gal) {
+    const mark = n => thumbs.forEach((t, i) => t.setAttribute('aria-current', i === n));
+    const go = n => gal.scrollTo({ left: n * gal.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
+    thumbs.forEach((t, i) => t.onclick = () => go(i));
+    gal.addEventListener('scroll', () => mark(Math.round(gal.scrollLeft / gal.clientWidth)), { passive: true });
+    const bar = document.querySelector('.buy');
+    const seen = new IntersectionObserver(([x]) => bar.classList.toggle('on', !x.isIntersecting), { rootMargin: '0px 0px 100000px 0px' });
+    seen.observe(document.querySelector('.info .btn'));
+  }
+});
