@@ -12,12 +12,22 @@ document.documentElement.classList.add('js');
 addEventListener('DOMContentLoaded', () => {
   // Filter on the home page
   const filters = [...document.querySelectorAll('[data-f]')], items = [...document.querySelectorAll('#products [data-k]')];
+  const find = document.querySelector('#find'), count = document.querySelector('#count');
+  const sift = () => {
+    const kind = filters.find(x => x.getAttribute('aria-pressed') === 'true')?.dataset.f;
+    const words = (find?.value || '').toLowerCase().split(/[ ]+/).filter(Boolean);
+    let n = 0;
+    items.forEach(i => { const t = i.textContent.toLowerCase() + ' ' + i.dataset.s; i.hidden = !!kind && i.dataset.k !== kind || !words.every(w => t.includes(w)); n += !i.hidden; });
+    if (count) count.textContent = n ? n + (n === 1 ? ' product' : ' products') : 'Nothing here with that word. Try another one, such as cat, neon or mug.';
+  };
+  find?.addEventListener('input', sift);
+  if (find?.value) sift();
   filters.forEach(b => b.onclick = () => {
     const show = () => {
       filters.forEach(x => x.setAttribute('aria-pressed', x === b));
-      items.forEach(i => i.hidden = !!b.dataset.f && i.dataset.k !== b.dataset.f);
+      sift();
     };
-    if (!document.startViewTransition || calm.matches) return show();
+    if (!document.startViewTransition || calm.matches || items.length > 60) return show();
     items.forEach((i, n) => i.style.viewTransitionName = 'c' + n);
     document.startViewTransition(show).finished.finally(() => items.forEach(i => i.style.viewTransitionName = ''));
   });
