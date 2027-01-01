@@ -32,9 +32,36 @@ addEventListener('DOMContentLoaded', () => {
     document.startViewTransition(show).finished.finally(() => items.forEach(i => i.style.viewTransitionName = ''));
   });
 
-  // Close the menu when a link in it stays on the same page
-  const menu = document.getElementById('menu');
-  menu?.addEventListener('click', e => { if (e.target.closest('a')) menu.hidePopover(); });
+  // Menu. Only plain transitions, so that it opens and closes the same way in every browser.
+  // It stays visible until the closing animation is over, and only then is it hidden.
+  const menu = document.getElementById('menu'), shade = document.querySelector('.shade'), opener = document.querySelector('.bar .ic');
+  if (menu) {
+    const rest = [...document.body.children].filter(x => x !== menu && x !== shade);
+    let timer;
+    const set = on => {
+      menu.classList.toggle('on', on); shade.classList.toggle('on', on);
+      document.documentElement.classList.toggle('lock', on);
+      opener.setAttribute('aria-expanded', on); rest.forEach(x => x.inert = on);
+    };
+    const open = () => {
+      clearTimeout(timer);
+      menu.style.setProperty('--r', Math.ceil(Math.hypot(innerWidth, innerHeight)) + 'px');
+      menu.hidden = false; menu.scrollTop = 0;
+      menu.getBoundingClientRect(); // lets the browser draw the small circle first
+      set(true); menu.querySelector('.ic').focus({ preventScroll: true });
+    };
+    const close = () => {
+      if (!menu.classList.contains('on')) return;
+      set(false); opener.focus({ preventScroll: true });
+      timer = setTimeout(() => menu.hidden = true, calm.matches ? 0 : 780);
+    };
+    opener.addEventListener('click', open);
+    menu.querySelector('.ic').addEventListener('click', close);
+    shade.addEventListener('click', close);
+    menu.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    addEventListener('pageshow', e => { if (e.persisted) { set(false); menu.hidden = true; } });
+  }
 
   // Picture gallery on product pages
   const gal = document.querySelector('.gal'), thumbs = [...document.querySelectorAll('.th button')];
